@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>378</width>
+    <height>392</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-color: #f5f5f5;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLineEdit" name="lineInput">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>40</y>
+      <width>113</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    background-color: #f0f0f0;
+    color: #333333;
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 5px;
+}
+QLineEdit:focus {
+    border: 2px solid #0078d7;
+    background-color: #ffffff;
+}
+
+QLineEdit:disabled {
+    background-color: #e0e0e0;
+    color: #a0a0a0;
+}
+
+QLineEdit:hover {
+    border: 2px solid #00aaff;
+}
+</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineOutput">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>100</y>
+      <width>113</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    background-color: #f0f0f0;
+    color: #333333;
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 5px;
+}
+QLineEdit:focus {
+    border: 2px solid #0078d7;
+    background-color: #ffffff;
+}
+
+QLineEdit:disabled {
+    background-color: #e0e0e0;
+    color: #a0a0a0;
+}
+
+QLineEdit:hover {
+    border: 2px solid #00aaff;
+}
+</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="lineText">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>160</y>
+      <width>113</width>
+      <height>26</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    background-color: #f0f0f0;
+    color: #333333;
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 5px;
+}
+QLineEdit:focus {
+    border: 2px solid #0078d7;
+    background-color: #ffffff;
+}
+
+QLineEdit:disabled {
+    background-color: #e0e0e0;
+    color: #a0a0a0;
+}
+
+QLineEdit:hover {
+    border: 2px solid #00aaff;
+}
+</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnStart">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>230</y>
+      <width>93</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #0078d7;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #005fa3;
+}
+QPushButton:pressed {
+    background-color: #004f82;
+}
+QPushButton:disabled {
+    background-color: #a0a0a0;
+    color: #e0e0e0;
+}</string>
+    </property>
+    <property name="text">
+     <string>Start</string>
+    </property>
+   </widget>
+   <widget class="QTextEdit" name="textLog">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>80</y>
+      <width>104</width>
+      <height>75</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QTextEdit {
+    background-color: #f0f0f0;
+    color: #333333;
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 5px;
+}
+QTextEdit:focus {
+    border: 2px solid #0078d7;
+    background-color: #ffffff;
+}
+
+QTextEdit:disabled {
+    background-color: #e0e0e0;
+    color: #a0a0a0;
+}
+
+QTextEdit:hover {
+    border: 2px solid #00aaff;
+}
+</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="progressBar">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>280</y>
+      <width>118</width>
+      <height>23</height>
+     </rect>
+    </property>
+    <property name="value">
+     <number>0</number>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>10</y>
+      <width>111</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">
+QLabel {
+    color: #333333;      
+    font-size: 14px;         
+    font-weight: bold;         
+    background-color: transparent; 
+}
+
+QLabel:hover {
+    color: #0078d7;
+}
+
+
+QLabel:disabled {
+    color: #a0a0a0;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Input Adress</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>70</y>
+      <width>111</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">
+QLabel {
+    color: #333333;      
+    font-size: 14px;         
+    font-weight: bold;         
+    background-color: transparent; 
+}
+
+QLabel:hover {
+    color: #0078d7;
+}
+
+
+QLabel:disabled {
+    color: #a0a0a0;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Output Adress</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>130</y>
+      <width>111</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">
+QLabel {
+    color: #333333;      
+    font-size: 14px;         
+    font-weight: bold;         
+    background-color: transparent; 
+}
+
+QLabel:hover {
+    color: #0078d7;
+}
+
+
+QLabel:disabled {
+    color: #a0a0a0;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Watermark</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>50</y>
+      <width>111</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">
+QLabel {
+    color: #333333;      
+    font-size: 14px;         
+    font-weight: bold;         
+    background-color: transparent; 
+}
+
+QLabel:hover {
+    color: #0078d7;
+}
+
+
+QLabel:disabled {
+    color: #a0a0a0;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Log</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>378</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

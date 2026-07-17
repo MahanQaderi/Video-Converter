@@ -1,0 +1,33 @@
+# Build outputs
+build/
+build-*/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# qmake generated files
+Makefile
+Makefile.*
+.qmake.stash
+object_script.*
+
+# Qt uic/moc/rcc generated files
+ui_*.h
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+*.qm
+
+# Qt Creator user/session files (machine-specific — should never be shared)
+*.pro.user
+*.pro.user.*
+.qtcreator/
+*.autosave
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
